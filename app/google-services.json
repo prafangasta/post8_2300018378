@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "381654011660",
+    "firebase_url": "https://postest8pmob-72c0b-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "postest8pmob-72c0b",
+    "storage_bucket": "postest8pmob-72c0b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:381654011660:android:386102b325c9dd5843c329",
+        "android_client_info": {
+          "package_name": "com.tata.finpost8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDhv0e8HRm53ki6Js_NaG0SrGI8eBsnKk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
